@@ -1,1 +1,1 @@
-MS in Applied Data Science at USC, finishing December 2026.
+MS in Applied Data Science at USC, finishing December 2027.
