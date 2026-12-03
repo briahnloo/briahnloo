@@ -1,1 +1,1 @@
-MS in Applied Data Science at USC, finishing December 2026. Research assistant at USC Melady Lab working on multimodal deep learning for computational pathology; previously AI evaluation infrastructure at Mercor and demand forecasting at Fracture.
+MS in Applied Data Science at USC, finishing December 2026.
